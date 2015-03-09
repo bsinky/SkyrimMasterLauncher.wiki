@@ -10,4 +10,4 @@ The enbinjector.ini is simple enough that SkyrimMasterLauncher could recreate a 
 - TESV.exe
 SkyrimMasterLauncher already gets the path to ENBInjector and Skyrim, adding functionality to recreate enbinjector.ini in the future would be easy enough.
 
-TL;DR - For now, put SkyrimMasterLauncher.exe and launcher-config.xml in the same directory as ENBInjector.exe
+**TL;DR** - For now, put SkyrimMasterLauncher.exe and launcher-config.xml in the same directory as ENBInjector.exe
